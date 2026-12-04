@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Amgad Al-Shikh" data-ar="أمجد الشيخ">Amgad Al-Shikh</title>
+<link id="fav" rel="icon" type="image/svg+xml" href="images/head_d.svg">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<!--
+  طريقة كتابة أي نص في الموقع:
+  data-en = النص بالإنجليزي ، data-ar = النص بالعربي
+  (الكلام اللي بين الوسمين هو نسخة احتياطية فقط)
+-->
+<body class="preload">
+
+<!-- الخلفية المتحركة -->
+<div class="bg"><span class="blob b1"></span><span class="blob b2"></span></div>
+
+
+<!-- ================= البار العلوي ================= -->
+<header class="nav">
+  <a class="logo" href="#home" aria-label="Home">
+    <img class="only-dark" src="images/mego_d.svg" alt="Mego">
+    <img class="only-light" src="images/mego_l.svg" alt="Mego">
+  </a>
+
+  <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+
+  <nav class="menu">
+    <a href="#about"    data-en="About Me"    data-ar="نبذة عني">About Me</a>
+    <a href="#studies"  data-en="My Studies"  data-ar="دراستي">My Studies</a>
+    <a href="#projects" data-en="My Projects" data-ar="مشاريعي">My Projects</a>
+    <a href="#" data-open="contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+
+    <button class="gear" aria-label="Settings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><polygon points="10.68,2.59 13.32,2.59 13.74,5.01 15.71,5.83 17.72,4.41 19.59,6.28 18.17,8.29 18.99,10.26 21.41,10.68 21.41,13.32 18.99,13.74 18.17,15.71 19.59,17.72 17.72,19.59 15.71,18.17 13.74,18.99 13.32,21.41 10.68,21.41 10.26,18.99 8.29,18.17 6.28,19.59 4.41,17.72 5.83,15.71 5.01,13.74 2.59,13.32 2.59,10.68 5.01,10.26 5.83,8.29 4.41,6.28 6.28,4.41 8.29,5.83 10.26,5.01"/><circle cx="12" cy="12" r="3"/></svg>
+    </button>
+  </nav>
+</header>
+
+<!-- نافذة الإعدادات: اللغة والمظهر -->
+<div class="settings">
+  <p data-en="Language" data-ar="اللغة">Language</p>
+  <div>
+    <button data-set="lang" data-val="system" data-en="System" data-ar="النظام">System</button>
+    <button data-set="lang" data-val="ar">العربية</button>
+    <button data-set="lang" data-val="en">English</button>
+  </div>
+  <p data-en="Theme" data-ar="المظهر">Theme</p>
+  <div>
+    <button data-set="theme" data-val="system" data-en="System" data-ar="النظام">System</button>
+    <!-- اللايت مطفي (disabled). علشان تشغله: شيل كلمة disabled وغيّر LIGHT_MODE_ENABLED في script.js -->
+    <button data-set="theme" data-val="light" data-en="Light" data-ar="فاتح" disabled>Light</button>
+    <button data-set="theme" data-val="dark" data-en="Dark" data-ar="داكن">Dark</button>
+  </div>
+</div>
+
+
+<main class="page">
+
+<!-- ================= Home ================= -->
+<section id="home" class="card hero">
+  <div class="hero-text">
+    <p class="hello" data-en="Hello, I'm" data-ar="أهلاً، أنا">Hello, I'm</p>
+    <h1 data-en="Amgad Al-Shikh" data-ar="أمجد الشيخ">Amgad Al-Shikh</h1>
+    <p class="lead" data-en="I am an information technology student, and I live in Alexandria, Egypt." data-ar="أنا طالب تكنولوجيا معلومات، وأعيش في الإسكندرية، مصر.">I am an information technology student, and I live in Alexandria, Egypt.</p>
+  </div>
+
+  <div class="hero-photo">
+    <div class="glow"></div>
+    <span class="sym" style="--x:4%;--y:14%;--d:0s">&lt;/&gt;</span>
+    <span class="sym" style="--x:86%;--y:8%;--d:-2s">{ }</span>
+    <span class="sym" style="--x:92%;--y:62%;--d:-4s">;</span>
+    <span class="sym" style="--x:0%;--y:70%;--d:-1s">( )</span>
+    <span class="sym" style="--x:48%;--y:-2%;--d:-3s">#</span>
+    <img src="images/Amgad.png" alt="Amgad Al-Shikh">
+  </div>
+</section>
+
+
+<!-- ================= About Me ================= -->
+<section id="about" class="card split">
+  <div>
+    <h2 data-en="About Me" data-ar="نبذة عني">About Me</h2>
+    <!-- اكتب وصفك هنا -->
+    <p data-en="Write a few lines about yourself and your life here." data-ar="اكتب هنا بضعة أسطر عن نفسك وعن حياتك.">Write a few lines about yourself and your life here.</p>
+  </div>
+
+  <!-- صورك: بتتغير كل ثانيتين (data-interval بالملي ثانية). انسخ <figure> لإضافة صورة -->
+  <div class="slider" data-slider data-interval="2000">
+    <button class="arrow" data-dir="-1" aria-label="Previous"></button>
+    <div class="slides">
+      <figure class="slide on"><img src="images/phote1.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote2.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote3.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote4.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote5.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote6.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote7.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote8.jpg" alt=""></figure>
+
+    </div>
+    <button class="arrow" data-dir="1" aria-label="Next"></button>
+  </div>
+</section>
+
+
+<!-- ================= My Studies ================= -->
+<section id="studies" class="card split">
+  <div>
+    <h2 data-en="My Studies" data-ar="دراستي">My Studies</h2>
+    <!-- اكتب وصف دراستك هنا -->
+    <p data-en="Write here what you study and what you have learned so far." data-ar="اكتب هنا ماذا تدرس وما تعلمته حتى الآن.">Write here what you study and what you have learned so far.</p>
+  </div>
+
+  <!-- الشهادات (من الأحدث للأقدم) بتتغير كل 5 ثواني. ضع رابط التحقق في href -->
+  <div class="slider" data-slider data-interval="5000">
+    <button class="arrow" data-dir="-1" aria-label="Previous"></button>
+    <div class="slides">
+      <figure class="slide on">
+        <img src="images/Testimonial05.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+      <figure class="slide">
+        <img src="images/Testimonial04.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+      <figure class="slide">
+        <img src="images/Testimonial03.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+      <figure class="slide">
+        <img src="images/Testimonial02.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+      <figure class="slide">
+        <img src="images/Testimonial01.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+    </div>
+    <button class="arrow" data-dir="1" aria-label="Next"></button>
+  </div>
+</section>
+
+
+<!-- ================= My Projects ================= -->
+<section id="projects" class="card">
+  <h2 data-en="My Projects" data-ar="مشاريعي">My Projects</h2>
+
+  <!-- المشاريع بتتغير كل 10 ثواني. انسخ <article> لإضافة مشروع.
+       لو ملهوش لينك سيب href فاضي ("") والزرار هيبقى معتم -->
+  <div class="slider" data-slider data-interval="10000">
+    <button class="arrow" data-dir="-1" aria-label="Previous"></button>
+    <div class="slides">
+
+      <article class="slide project on">
+        <div class="project-text">
+          <h3 data-en="Project One" data-ar="المشروع الأول">Project One</h3>
+          <p data-en="Short description of the project: what it does and what you used to build it." data-ar="وصف مختصر للمشروع: ماذا يفعل وما الذي استخدمته في بنائه.">Short description.</p>
+        </div>
+        <div class="project-media">
+          <img src="images/project1.svg" alt="">
+          <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Preview" data-ar="معاينة">Preview</a>
+        </div>
+      </article>
+
+      <article class="slide project">
+        <div class="project-text">
+          <h3 data-en="Project Two" data-ar="المشروع الثاني">Project Two</h3>
+          <p data-en="Short description of the project: what it does and what you used to build it." data-ar="وصف مختصر للمشروع: ماذا يفعل وما الذي استخدمته في بنائه.">Short description.</p>
+        </div>
+        <div class="project-media">
+          <img src="images/project2.svg" alt="">
+          <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Preview" data-ar="معاينة">Preview</a>
+        </div>
+      </article>
+
+      <article class="slide project">
+        <div class="project-text">
+          <h3 data-en="Project Three (no link)" data-ar="المشروع الثالث (بدون رابط)">Project Three</h3>
+          <p data-en="This project has no link yet, so its button is dimmed and does nothing." data-ar="المشروع ده لسه ملوش رابط، فالزرار معتم ومبيعملش حاجة.">No link yet.</p>
+        </div>
+        <div class="project-media">
+          <img src="images/project3.svg" alt="">
+          <a class="btn" href="" target="_blank" rel="noopener" data-en="Preview" data-ar="معاينة">Preview</a>
+        </div>
+      </article>
+
+    </div>
+    <button class="arrow" data-dir="1" aria-label="Next"></button>
+  </div>
+</section>
+
+<!-- ================= إرسال رسالة (بتوصل على الإيميل) ================= -->
+<section id="message" class="card">
+  <h2 data-en="Send Me a Message" data-ar="ارسل لي رسالة">Send Me a Message</h2>
+  <form class="form" id="mail-form">
+    <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="_subject" value="New message from my website">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="name" dir="auto" required data-ph-en="Your name" data-ph-ar="اسمك">
+    <input type="email" name="email" dir="auto" required data-ph-en="Your email" data-ph-ar="بريدك الإلكتروني">
+    <textarea name="message" rows="5" dir="auto" required data-ph-en="Your message" data-ph-ar="رسالتك"></textarea>
+    <button class="btn" type="submit" data-en="Send" data-ar="إرسال">Send</button>
+    <p class="form-status" id="form-status"></p>
+  </form>
+</section>
+
+</main>
+
+
+<!-- ================= نافذة Contact =================
+     data-i = اسم الأيقونة | href = رابط حسابك (بيفتح في تاب جديدة) -->
+<dialog id="contact">
+  <button class="close" aria-label="Close">&times;</button>
+  <h2 data-en="Contact" data-ar="تواصل معي">Contact</h2>
+  <div class="icons">
+    <a data-i="facebook"  title="Facebook"  href="https://example.com" target="_blank" rel="noopener"></a>
+    <a data-i="instagram" title="Instagram" href="https://example.com" target="_blank" rel="noopener"></a>
+    <a data-i="tiktok"    title="TikTok"    href="https://example.com" target="_blank" rel="noopener"></a>
+    <a data-i="x"         title="X"         href="https://example.com" target="_blank" rel="noopener"></a>
+    <a data-i="threads"   title="Threads"   href="https://example.com" target="_blank" rel="noopener"></a>
+    <a data-i="discord"   title="Discord"   href="https://example.com" target="_blank" rel="noopener"></a>
+    <a data-i="twitch"    title="Twitch"    href="https://example.com" target="_blank" rel="noopener"></a>
+    <a data-i="github"    title="GitHub"    href="https://example.com" target="_blank" rel="noopener"></a>
+    <a data-i="linkedin"  title="LinkedIn"  href="https://example.com" target="_blank" rel="noopener"></a>
+    <a data-i="whatsapp"  title="WhatsApp"  data-chat="https://wa.me/MegoAlshikh" target="_blank" rel="noopener"></a>
+    <a data-i="telegram"  title="Telegram"  data-chat="https://t.me/MegoAlshikh" target="_blank" rel="noopener"></a>
+    <a data-i="gmail"     title="Email"     href="https://mail.google.com/mail/?view=cm&to=megoalshikh@gmail.com" target="_blank" rel="noopener"></a>
+    <a data-i="youtube"   title="YouTube"   href="https://example.com" target="_blank" rel="noopener"></a>
+  </div>
+</dialog>
+
+</body>
+</html>
