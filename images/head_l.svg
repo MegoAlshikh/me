@@ -1,0 +1,51 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+	<style>
+		.s0 { fill: #007e00 } 
+		.s1 { fill: #000000 } 
+	</style>
+	<path id="Layer 1" fill-rule="evenodd" class="s0" d="m200 0h624c110.46 0 200 89.54 200 200v624c0 110.46-89.54 200-200 200h-624c-110.46 0-200-89.54-200-200v-624c0-110.46 89.54-200 200-200z"/>
+	<filter id="f0">
+		<feFlood flood-color="#000000" flood-opacity="1" />
+		<feBlend mode="normal" in2="SourceGraphic"/>
+		<feComposite in2="SourceAlpha" operator="in" />
+	</filter>
+	<g id="Folder 4" filter="url(#f0)">
+		<g id="Folder 3">
+			<path id="Shape 1 copy 26" fill-rule="evenodd" class="s1" d="m105.13 511.5v58.12h-58.13v-58.12z"/>
+			<path id="Shape 1 copy" fill-rule="evenodd" class="s1" d="m163.25 453.38v58.12h-58.12v-58.12z"/>
+			<path id="Shape 1 copy 8" fill-rule="evenodd" class="s1" d="m163.25 569.63v58.12h-58.12v-58.12z"/>
+			<path id="Shape 1 copy 2" fill-rule="evenodd" class="s1" d="m221.38 453.38v58.12h-58.13v-58.12z"/>
+			<path id="Shape 1 copy 7" fill-rule="evenodd" class="s1" d="m221.38 569.63v58.12h-58.13v-58.12z"/>
+			<path id="Shape 1 copy 3" fill-rule="evenodd" class="s1" d="m279.5 395.25v58.13h-58.12v-58.13z"/>
+			<path id="Shape 1 copy 6" fill-rule="evenodd" class="s1" d="m279.5 627.75v58.13l-58.12-0.01v-58.12z"/>
+			<path id="Shape 1 copy 4" fill-rule="evenodd" class="s1" d="m337.63 395.25v58.13h-58.13v-58.13z"/>
+			<path id="Shape 1 copy 5" fill-rule="evenodd" class="s1" d="m337.63 627.75v58.13l-58.13-0.01v-58.12z"/>
+		</g>
+		<filter id="f1">
+			<feFlood flood-color="#ffffff" flood-opacity="1" />
+			<feBlend mode="normal" in2="SourceGraphic"/>
+			<feComposite in2="SourceAlpha" operator="in" />
+		</filter>
+		<g id="Folder 2" filter="url(#f1)">
+			<path id="Shape 1 copy 9" fill-rule="evenodd" class="s1" d="m453.88 685.88v58.12h-58.13v-58.12z"/>
+			<path id="Shape 1 copy 10" fill-rule="evenodd" class="s1" d="m453.88 627.75v58.13l-58.13-0.01v-58.12z"/>
+			<path id="Shape 1 copy 11" fill-rule="evenodd" class="s1" d="m512 569.63v58.12h-58.12v-58.12z"/>
+			<path id="Shape 1 copy 12" fill-rule="evenodd" class="s1" d="m512 511.5v58.12l-58.12 0.01v-58.13z"/>
+			<path id="Shape 1 copy 13" fill-rule="evenodd" class="s1" d="m570.13 453.38v58.12h-58.13v-58.12z"/>
+			<path id="Shape 1 copy 14" fill-rule="evenodd" class="s1" d="m570.13 395.25v58.13l-58.13-0.01v-58.12z"/>
+			<path id="Shape 1 copy 15" fill-rule="evenodd" class="s1" d="m628.25 337.13v58.12h-58.12v-58.12z"/>
+			<path id="Shape 1 copy 16" fill-rule="evenodd" class="s1" d="m628.25 279v58.13l-58.12-0.01v-58.12z"/>
+		</g>
+		<g id="Folder 1">
+			<path id="Shape 1 copy 17" fill-rule="evenodd" class="s1" d="m744.5 395.25v58.13l-58.13-0.01 0.01-58.12z"/>
+			<path id="Shape 1 copy 18" fill-rule="evenodd" class="s1" d="m802.63 395.25v58.13l-58.13-0.01v-58.12z"/>
+			<path id="Shape 1 copy 19" fill-rule="evenodd" class="s1" d="m860.75 453.38v58.12h-58.12v-58.12z"/>
+			<path id="Shape 1 copy 20" fill-rule="evenodd" class="s1" d="m918.88 453.38v58.12h-58.13v-58.12z"/>
+			<path id="Shape 1 copy 21" fill-rule="evenodd" class="s1" d="m977 511.5v58.13l-58.12-0.01v-58.12z"/>
+			<path id="Shape 1 copy 22" fill-rule="evenodd" class="s1" d="m918.88 569.63v58.12h-58.13v-58.12z"/>
+			<path id="Shape 1 copy 23" fill-rule="evenodd" class="s1" d="m860.75 569.63v58.12h-58.12v-58.12z"/>
+			<path id="Shape 1 copy 24" fill-rule="evenodd" class="s1" d="m802.63 627.75v58.13h-58.13v-58.13z"/>
+			<path id="Shape 1 copy 25" fill-rule="evenodd" class="s1" d="m744.5 627.75v58.13l-58.13-0.01 0.01-58.12z"/>
+		</g>
+	</g>
+</svg>
