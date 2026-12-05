@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Amgad Al-Shikh" data-ar="أمجد الشيخ">Amgad Al-Shikh</title>
+<link id="favicon" rel="icon" type="image/svg+xml" href="images/head_d.svg">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body class="loading">
+
+<div class="background">
+  <span class="blob blob1"></span>
+  <span class="blob blob2"></span>
+</div>
+
+<div class="scroll-bar" id="scrollBar"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home">
+    <img class="only-dark" src="images/mego_d.svg" alt="Mego">
+    <img class="only-light" src="images/mego_l.svg" alt="Mego">
+  </a>
+
+  <button class="burger" id="burger" aria-label="Menu">
+    <i></i><i></i><i></i>
+  </button>
+
+  <nav class="menu">
+    <a href="#about" data-en="About Me" data-ar="نبذة عني">About Me</a>
+    <a href="#studies" data-en="My Studies" data-ar="دراستي">My Studies</a>
+    <a href="#projects" data-en="My Projects" data-ar="مشاريعي">My Projects</a>
+    <a href="#" id="openContact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+
+    <button class="gear" id="gear" aria-label="Settings">
+      <svg class="gear-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><polygon points="10.68,2.59 13.32,2.59 13.74,5.01 15.71,5.83 17.72,4.41 19.59,6.28 18.17,8.29 18.99,10.26 21.41,10.68 21.41,13.32 18.99,13.74 18.17,15.71 19.59,17.72 17.72,19.59 15.71,18.17 13.74,18.99 13.32,21.41 10.68,21.41 10.26,18.99 8.29,18.17 6.28,19.59 4.41,17.72 5.83,15.71 5.01,13.74 2.59,13.32 2.59,10.68 5.01,10.26 5.83,8.29 4.41,6.28 6.28,4.41 8.29,5.83 10.26,5.01"/><circle cx="12" cy="12" r="3"/></svg>
+      <svg class="gear-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+    </button>
+  </nav>
+</header>
+
+<div class="dev-notice" id="devNotice">
+  <button class="dev-close" id="devClose" aria-label="Close">&times;</button>
+  <p class="dev-ar">الموقع قيد التطوير</p>
+  <p class="dev-en">This website is under development</p>
+</div>
+
+<div class="settings" id="settings">
+  <p data-en="Language" data-ar="اللغة">Language</p>
+  <div>
+    <button data-type="lang" data-value="ar">العربية</button>
+    <button data-type="lang" data-value="system" data-en="System" data-ar="النظام">System</button>
+    <button data-type="lang" data-value="en">English</button>
+  </div>
+  <p data-en="Theme" data-ar="المظهر">Theme</p>
+  <div>
+    <button data-type="theme" data-value="light" data-en="Light" data-ar="فاتح">Light</button>
+    <button data-type="theme" data-value="system" data-en="System" data-ar="النظام">System</button>
+    <button data-type="theme" data-value="dark" data-en="Dark" data-ar="داكن">Dark</button>
+  </div>
+  <button class="save" id="saveSettings" aria-label="Save">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4,12 10,18 20,6"/></svg>
+  </button>
+</div>
+
+<main class="page">
+
+<section id="home" class="box hero">
+  <div class="hero-text">
+    <p class="hello" data-en="Hello, I'm" data-ar="أهلاً، أنا">Hello, I'm</p>
+    <h1 data-en="Amgad Al-Shikh" data-ar="أمجد الشيخ">Amgad Al-Shikh</h1>
+    <p class="lead" data-en="I am an information technology student, and I live in Alexandria, Egypt." data-ar="أنا طالب تكنولوجيا معلومات، وأعيش في الإسكندرية، مصر.">I am an information technology student, and I live in Alexandria, Egypt.</p>
+  </div>
+
+  <div class="hero-photo">
+    <div class="glow"></div>
+    <span class="symbol" style="--x:4%;--y:14%;--d:0s">&lt;/&gt;</span>
+    <span class="symbol" style="--x:86%;--y:8%;--d:-2s">{ }</span>
+    <span class="symbol" style="--x:92%;--y:62%;--d:-4s">;</span>
+    <span class="symbol" style="--x:0%;--y:70%;--d:-1s">( )</span>
+    <span class="symbol" style="--x:48%;--y:-2%;--d:-3s">#</span>
+    <img class="only-dark" src="images/Amgad-d.png" alt="Amgad Al-Shikh">
+    <img class="only-light" src="images/Amgad-l.png" alt="Amgad Al-Shikh">
+  </div>
+</section>
+
+<section id="about" class="box two-columns">
+  <h2 data-en="About Me" data-ar="نبذة عني">About Me</h2>
+
+  <p class="side-text" data-en="I am an Egyptian from Alexandria Governorate, passionate about technology and everything new in the digital world. I believe life is full of experiences worth exploring, and I have a wide range of interests, including fishing, motorcycle riding, and horseback riding. I enjoy new adventures, discovering new places, and experiencing different cultures.
+
+My ambitions include completing my university education, traveling around the world to explore different countries and cultures, and turning my vision of establishing my own company into reality, a project I am currently working on planning." data-ar="أنا شاب مصري من محافظة الإسكندرية، شغوف بالتكنولوجيا وكل ما هو جديد في عالمها، وأؤمن بأن الحياة مليئة بالتجارب التي تستحق الاستكشاف. أمتلك اهتمامات متنوعة، فأنا أحب الصيد وركوب الدراجات النارية والخيل، وأستمتع بخوض تجارب جديدة واكتشاف أماكن وثقافات مختلفة.
+
+أطمح إلى إتمام دراستي الجامعية، ثم السفر حول العالم لاكتشاف دول وثقافات جديدة، والعمل على تحقيق حلمي في تأسيس شركتي الخاصة، وهو المشروع الذي أعمل حاليًا على التخطيط له.">I am an Egyptian from Alexandria Governorate, passionate about technology and everything new in the digital world. I believe life is full of experiences worth exploring, and I have a wide range of interests, including fishing, motorcycle riding, and horseback riding. I enjoy new adventures, discovering new places, and experiencing different cultures.
+
+My ambitions include completing my university education, traveling around the world to explore different countries and cultures, and turning my vision of establishing my own company into reality, a project I am currently working on planning.</p>
+
+  <div class="slider" data-time="2000">
+    <button class="arrow" data-dir="-1" aria-label="Previous"></button>
+    <div class="slides">
+      <figure class="slide on"><img src="images/phote1.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote2.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote3.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote4.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote5.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote6.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote7.jpg" alt=""></figure>
+      <figure class="slide"><img src="images/phote8.jpg" alt=""></figure>
+    </div>
+    <button class="arrow" data-dir="1" aria-label="Next"></button>
+  </div>
+</section>
+
+<section id="studies" class="box two-columns">
+  <h2 data-en="My Studies" data-ar="دراستي">My Studies</h2>
+
+  <p class="side-text" data-en="I am an Information Technology student at Borg El Arab Technological University, passionate about technology and programming. I am always eager to expand my knowledge, develop my skills, and explore new technologies. Having earned several certifications in programming, I am currently focusing on cybersecurity, with the ambition of deepening my expertise and building a successful career in this field." data-ar="أنا طالب تكنولوجيا المعلومات بجامعة برج العرب التكنولوجية، أمتلك شغفًا كبيرًا بعالم التكنولوجيا والبرمجة، وأسعى باستمرار إلى تطوير مهاراتي واكتساب خبرات جديدة. حصلت على عدد من الشهادات في مجال البرمجة، وأهتم حاليًا بمجال الأمن السيبراني، حيث أطمح إلى التعمق فيه وتطوير نفسي لأصبح محترفًا في هذا المجال.">I am an Information Technology student at Borg El Arab Technological University, passionate about technology and programming. I am always eager to expand my knowledge, develop my skills, and explore new technologies. Having earned several certifications in programming, I am currently focusing on cybersecurity, with the ambition of deepening my expertise and building a successful career in this field.</p>
+
+  <div class="slider" data-time="5000">
+    <button class="arrow" data-dir="-1" aria-label="Previous"></button>
+    <div class="slides">
+      <figure class="slide on">
+        <img src="images/Testimonial05.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+      <figure class="slide">
+        <img src="images/Testimonial04.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+      <figure class="slide">
+        <img src="images/Testimonial03.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+      <figure class="slide">
+        <img src="images/Testimonial02.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+      <figure class="slide">
+        <img src="images/Testimonial01.jpg" alt="Certificate">
+        <a class="btn" href="https://example.com" target="_blank" rel="noopener" data-en="Verify certificate" data-ar="تحقق من الشهادة">Verify certificate</a>
+      </figure>
+    </div>
+    <button class="arrow" data-dir="1" aria-label="Next"></button>
+  </div>
+</section>
+
+<section id="projects" class="box">
+  <h2 data-en="My Projects" data-ar="مشاريعي">My Projects</h2>
+
+  <div class="slider" data-time="10000">
+    <button class="arrow" data-dir="-1" aria-label="Previous"></button>
+    <div class="slides">
+      <article class="slide project on">
+        <div>
+          <h3 data-en="My personal website" data-ar="موقعى الشخصى">My personal website</h3>
+          <p data-en="A personal website developed using HTML, CSS, and JavaScript. It is one of my earliest projects in the field of web development." data-ar="موقع شخصي قمت بتطويره باستخدام HTML وCSS وJavaScript، ويُعد من أوائل مشاريعي في مجال تطوير مواقع الويب.">A personal website developed using HTML, CSS, and JavaScript. It is one of my earliest projects in the field of web development.</p>
+        </div>
+        <div class="project-media">
+          <img src="images/project1.png" alt="">
+          <a class="btn" href="https://megoalshikh.github.io/me" target="_blank" rel="noopener" data-en="Preview" data-ar="معاينة">Preview</a>
+        </div>
+      </article>
+    </div>
+    <button class="arrow" data-dir="1" aria-label="Next"></button>
+  </div>
+</section>
+
+<section id="message" class="box">
+  <h2 data-en="Send Me a Message" data-ar="ارسل لي رسالة">Send Me a Message</h2>
+  <form class="form" id="mailForm">
+    <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="_subject" value="New message from my website">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="name" dir="auto" required data-ph-en="Your name" data-ph-ar="اسمك">
+    <input type="email" name="email" dir="auto" required data-ph-en="Your email" data-ph-ar="بريدك الإلكتروني">
+    <textarea name="message" rows="5" dir="auto" required data-ph-en="Your message" data-ph-ar="رسالتك"></textarea>
+    <button class="btn" type="submit" data-en="Send" data-ar="إرسال">Send</button>
+    <p class="form-status" id="formStatus"></p>
+  </form>
+</section>
+
+</main>
+
+<dialog id="contact">
+  <button class="close" id="closeContact" aria-label="Close">&times;</button>
+  <h2 data-en="Contact" data-ar="تواصل معي">Contact</h2>
+  <div class="icons">
+    <a data-icon="facebook" title="Facebook" href="https://www.facebook.com/MegoAlshikh/" target="_blank" rel="noopener"></a>
+    <a data-icon="instagram" title="Instagram" href="https://www.instagram.com/MegoAlshikh/" target="_blank" rel="noopener"></a>
+    <a data-icon="tiktok" title="TikTok" href="https://www.tiktok.com/@MegoAlshikh" target="_blank" rel="noopener"></a>
+    <a data-icon="x" title="X" href="https://x.com/MegoAlshikh" target="_blank" rel="noopener"></a>
+    <a data-icon="threads" title="Threads" href="https://www.threads.com/@MegoAlshikh" target="_blank" rel="noopener"></a>
+    <a data-icon="discord" title="Discord" href="https://discord.com/channels/@megoalshikh" target="_blank" rel="noopener"></a>
+    <a data-icon="twitch" title="Twitch" href="https://www.twitch.tv/MegoAlshikh" target="_blank" rel="noopener"></a>
+    <a data-icon="github" title="GitHub" href="https://github.com/MegoAlshikh" target="_blank" rel="noopener"></a>
+    <a data-icon="linkedin" title="LinkedIn" href="https://www.linkedin.com/in/megoalshikh/" target="_blank" rel="noopener"></a>
+    <a data-icon="whatsapp" title="WhatsApp" data-chat="https://wa.me/MegoAlshikh" target="_blank" rel="noopener"></a>
+    <a data-icon="telegram" title="Telegram" data-chat="https://t.me/MegoAlshikh" target="_blank" rel="noopener"></a>
+    <a data-icon="gmail" title="Email" href="https://mail.google.com/mail/?view=cm&to=megoalshikh@gmail.com" target="_blank" rel="noopener"></a>
+    <a data-icon="youtube" title="YouTube" href="https://www.youtube.com/@MegoAlshikh" target="_blank" rel="noopener"></a>
+  </div>
+</dialog>
+
+</body>
+</html>
